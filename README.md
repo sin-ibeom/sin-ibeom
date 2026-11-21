@@ -4,7 +4,6 @@
 
 ### 안녕하세요, 신이범입니다.
 
-백엔드와 인프라에 관심을 두고, Android 앱을 만들며 배우는 학생 개발자입니다.
 
 <a href="https://dev-cat.kr">Website ↗</a> &nbsp; · &nbsp; <a href="mailto:support@dev-cat.kr">Email ↗</a> &nbsp; · &nbsp; <a href="https://github.com/sin-ibeom?tab=repositories">Repositories ↗</a>
 
@@ -14,9 +13,9 @@
 
 ## About
 
-- **Education** &nbsp; 경기오산소프트웨어고등학교
-- **Learning** &nbsp; Java 기반 Android 앱 개발
-- **Interests** &nbsp; 백엔드 개발 · 셀프 호스팅 · 게임 서버 운영
+- **Education** &nbsp; <br>경기오산소프트웨어고등학교
+  <br>
+- **Learning** &nbsp; <br>Java 기반 웹 개발
 
 <br>
 
@@ -29,13 +28,6 @@
   <img src="https://img.shields.io/badge/HTML5-334155?style=flat-square&logo=html5&logoColor=93c5fd" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-334155?style=flat-square" alt="CSS3" />
 </p>
-
-| Area | Technologies |
-| :--- | :--- |
-| App & Backend | Android Studio · Flask |
-| Database | MySQL · Oracle |
-| Infrastructure | Linux · Proxmox · Cloudflare · WireGuard |
-| Community | Discord |
 
 <br>
 
